@@ -1,0 +1,21 @@
+# بياناتك الشخصية: لا تُرفع
+config.json
+*.backup.json
+tasks.json
+
+# ملفات صوت الأذان (ضعها في مجلد البيانات على جهازك)
+*.mp3
+*.wav
+
+# خطوط غير مسموح بنشرها، وصفحة الجوال القديمة
+mohanad.ttf
+tasks.html
+
+# ناتج البناء
+.venv/
+build/
+dist/
+*.spec
+build.log
+__pycache__/
+*.pyc
